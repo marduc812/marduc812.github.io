@@ -141,6 +141,20 @@ Lightstreamer.version
 //'8.0.1'
 ```
 
+#### litHTML
+
+```js
+litHtmlVersions
+//['3.2.1', '3.2.1', '3.3.3']
+```
+
+#### litElement
+
+```js
+litElementVersions
+//['4.1.1', '4.1.1', '4.2.2']
+```
+
 #### Moment.js
 
 ```js
